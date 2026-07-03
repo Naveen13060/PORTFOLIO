@@ -1,0 +1,48 @@
+*{
+    background-color:  hsl(200, 18%, 87%);
+    color:  rgb(172, 55, 67);
+}
+.one{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.two{
+    font: bold;
+}
+li{
+    font: italic;
+}
+.three,.four{
+    display: inline-block;
+}
+.four{
+    padding-left: 1250px;
+}
+.three:hover{
+    cursor: pointer;
+    color: grey;
+}
+table {
+            border-collapse: collapse;
+            width: 100%;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+caption {
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+th, td {
+            border: 2px solid black;
+            padding: 6px;
+        }
+ th {
+            background-color: #e0e0e0;
+        }
+ .break {
+            background-color: #d9d9d9;
+            font-weight: bold;
+        }
+.five{
+    margin-left: 1100px;
+}

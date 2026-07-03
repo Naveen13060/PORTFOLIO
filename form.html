@@ -1,0 +1,60 @@
+<head>
+    <title>REGISTRATION FORM</title>
+</head>
+<body style="background-color: hsl(200, 18%, 87%);color: rgb(172, 55, 67);">
+<hr>
+<center>
+<h1>User Registration form</h1>
+</center>
+<hr>
+<center>
+<form>
+  
+    <table>
+        <tr>
+            <td>Name:</td><td><input type="text" placeholder="enter your namme"></td>
+        </tr>
+        <tr>
+            <td>Email:</td><td><input type="email" placeholder="enter your email address"></td>
+        </tr>
+        <tr>
+            <td>Gender:</td><td><input type="radio" name="boy">Male</td><td><input type="radio" name="boy">Female</td>
+        </tr>
+        <tr>
+            <td>Skills:</td><td><input type="radio">Java</td><td><input type="radio">c</td><td><input type="radio">python"</td>
+        </tr>
+        <tr>
+            <td>Department</td>
+            <td>
+                <select>
+                    <option>cse</option>
+                    <option>it</option>
+                    <option>eee</option>
+                    <option>ece</option>
+                    <option>mech</option>
+                    <option>civil</option>
+                    <option>chemical</option>
+                    <option>bme</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Address</td>
+            <td><textarea placeholder="ENTER YOUR ADDRESS"></textarea></td>
+        </tr>
+        <tr>
+            <td><button onclick="submitbt()">submit</button></td><td><input type="reset"></td>
+        </tr>
+    </table>
+</form>
+</center>
+<hr>
+<center>
+    <a href="portfolio.html">Home</a>
+</center>
+<hr>
+<script>
+    function submitbt(){
+        alert("your details are submitted")
+    }
+</script>
